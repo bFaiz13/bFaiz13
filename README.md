@@ -50,7 +50,6 @@
 
 ### 🌍 Connect With Me
 
-📧 Email: **faiz20b@gmail.com**  
 🔗 LinkedIn: *https://www.linkedin.com/in/faizal-belim-67925b218*  
 🎨 Portfolio / Figma: *coming soon*  
 
